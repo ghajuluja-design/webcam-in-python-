@@ -1,11 +1,4 @@
 """
-Simple real-time face and hand gesture detector using MediaPipe and OpenCV.
-
-Dependencies:
-    pip install mediapipe opencv-python
-
-Run:
-    python3 detect_face_hand_gestures.py
 Press 'q' to quit.
 """
 
